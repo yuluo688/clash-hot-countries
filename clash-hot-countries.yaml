@@ -1,21 +1,33 @@
 # profile-title: 热门国家免费
 # profile-update-interval: 12
 # 热门国家免费代理（中文节点名）链式/dialer-proxy 用
-# Generated: 2026-12-06 05:32:15 CST (Asia/Shanghai)
+# Generated: 2026-12-06 15:29:59 CST (Asia/Shanghai)
 # Criteria: HTTPS OK + geo match + ≥3/4 hold ~30–40s (two rounds when possible)
 # Countries: US, JP, SG, HK, KR, DE, GB, FR, TR, IN, ID, TW, MY, TH, NL, CA, AU, BR
 # Prefer encrypted (vless/ss/vmess/trojan); else no-auth HTTP/SOCKS
 # Usable total: 12
-# Per-country: {"US": 2, "JP": 0, "SG": 0, "HK": 4, "KR": 2, "DE": 1, "GB": 0, "FR": 1, "TR": 0, "IN": 2, "ID": 0, "TW": 0, "MY": 0, "TH": 0, "NL": 0, "CA": 0, "AU": 0, "BR": 0}
+# Per-country: {"US": 1, "JP": 4, "SG": 0, "HK": 3, "KR": 0, "DE": 0, "GB": 0, "FR": 1, "TR": 0, "IN": 2, "ID": 1, "TW": 0, "MY": 0, "TH": 0, "NL": 0, "CA": 0, "AU": 0, "BR": 0}
 proxies:
   - name: "美国-HTTP-20.98.234.24"
     type: "http"
     server: "20.98.234.24"
     port: 8080
-  - name: "美国-HTTP-206.189.77.238-2"
+  - name: "日本-HTTP-158.101.152.7"
     type: "http"
-    server: "206.189.77.238"
-    port: 3128
+    server: "158.101.152.7"
+    port: 7890
+  - name: "日本-SOCKS4-158.101.152.7-2"
+    type: "socks5"
+    server: "158.101.152.7"
+    port: 7890
+  - name: "日本-SOCKS5-176.32.70.190-3"
+    type: "socks5"
+    server: "176.32.70.190"
+    port: 1080
+  - name: "日本-SOCKS5-158.101.152.7-4"
+    type: "socks5"
+    server: "158.101.152.7"
+    port: 7890
   - name: "香港-HTTP-203.86.122.227"
     type: "http"
     server: "203.86.122.227"
@@ -28,22 +40,6 @@ proxies:
     type: "socks5"
     server: "45.194.33.12"
     port: 30001
-  - name: "香港-SOCKS5-123.58.219.171-4"
-    type: "socks5"
-    server: "123.58.219.171"
-    port: 10808
-  - name: "韩国-SOCKS5-43.108.84.178"
-    type: "socks5"
-    server: "43.108.84.178"
-    port: 1080
-  - name: "韩国-SOCKS5-183.106.215.208-2"
-    type: "socks5"
-    server: "183.106.215.208"
-    port: 1080
-  - name: "德国-SOCKS5-91.107.179.68"
-    type: "socks5"
-    server: "91.107.179.68"
-    port: 10809
   - name: "法国-SOCKS5-137.74.12.203"
     type: "socks5"
     server: "137.74.12.203"
@@ -56,3 +52,7 @@ proxies:
     type: "http"
     server: "103.244.243.155"
     port: 3128
+  - name: "印尼-HTTP-103.130.61.61"
+    type: "http"
+    server: "103.130.61.61"
+    port: 8081
