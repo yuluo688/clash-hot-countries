@@ -1,81 +1,65 @@
 # profile-title: Hot Countries Free
 # profile-update-interval: 12
 # Hot-country free proxies for chain/dialer-proxy use
-# Generated: 2026-12-07 15:28:03 CST (Asia/Shanghai)
+# Generated: 2026-12-08 15:23:48 CST (Asia/Shanghai)
 # Criteria: HTTPS OK + geo match + ≥3/4 hold ~30–40s (two rounds when possible)
 # Countries: US, JP, SG, HK, KR, DE, GB, FR, TR, IN, ID, TW, MY, TH, NL, CA, AU, BR
 # Prefer encrypted (vless/ss/vmess/trojan); else no-auth HTTP/SOCKS
-# Usable total: 20
-# Per-country: {"US": 4, "JP": 2, "SG": 1, "HK": 5, "KR": 0, "DE": 1, "GB": 0, "FR": 1, "TR": 1, "IN": 2, "ID": 2, "TW": 0, "MY": 0, "TH": 0, "NL": 1, "CA": 0, "AU": 0, "BR": 0}
+# Usable total: 17
+# Per-country: {"US": 5, "JP": 1, "SG": 0, "HK": 2, "KR": 0, "DE": 1, "GB": 1, "FR": 1, "TR": 0, "IN": 2, "ID": 3, "TW": 0, "MY": 0, "TH": 0, "NL": 1, "CA": 0, "AU": 0, "BR": 0}
 proxies:
-  - name: "US-HTTP-129.153.97.250"
+  - name: "US-HTTP-107.191.40.150"
+    type: "http"
+    server: "107.191.40.150"
+    port: 2011
+  - name: "US-HTTP-129.153.97.250-2"
     type: "http"
     server: "129.153.97.250"
     port: 9443
-  - name: "US-HTTP-47.254.46.40-2"
+  - name: "US-HTTP-20.98.234.24-3"
     type: "http"
-    server: "47.254.46.40"
+    server: "20.98.234.24"
+    port: 8080
+  - name: "US-HTTP-165.154.162.73-4"
+    type: "http"
+    server: "165.154.162.73"
+    port: 8888
+  - name: "US-HTTP-18.223.100.239-5"
+    type: "http"
+    server: "18.223.100.239"
     port: 3128
-  - name: "US-HTTP-137.31.54.52-3"
-    type: "http"
-    server: "137.31.54.52"
-    port: 9443
-  - name: "US-HTTP-137.31.54.52-4"
-    type: "http"
-    server: "137.31.54.52"
-    port: 9480
-  - name: "JP-SOCKS5-103.76.85.239"
+  - name: "JP-SOCKS5-158.101.152.7"
     type: "socks5"
-    server: "103.76.85.239"
-    port: 5555
-  - name: "JP-SOCKS5-101.36.104.239-2"
-    type: "socks5"
-    server: "101.36.104.239"
-    port: 10808
-  - name: "SG-SOCKS5-103.248.228.166"
-    type: "socks5"
-    server: "103.248.228.166"
-    port: 5555
+    server: "158.101.152.7"
+    port: 7890
   - name: "HK-HTTP-203.86.122.227"
     type: "http"
     server: "203.86.122.227"
     port: 3128
-  - name: "HK-HTTP-165.154.7.156-2"
+  - name: "HK-SOCKS5-123.58.219.171-2"
+    type: "socks5"
+    server: "123.58.219.171"
+    port: 10808
+  - name: "DE-HTTP-217.154.195.87"
     type: "http"
-    server: "165.154.7.156"
+    server: "217.154.195.87"
     port: 8888
-  - name: "HK-SOCKS5-103.250.173.108-3"
-    type: "socks5"
-    server: "103.250.173.108"
-    port: 1080
-  - name: "HK-SOCKS5-43.250.173.32-4"
-    type: "socks5"
-    server: "43.250.173.32"
-    port: 1080
-  - name: "HK-HTTP-43.99.60.244-5"
+  - name: "GB-HTTP-198.244.254.77"
     type: "http"
-    server: "43.99.60.244"
-    port: 8089
-  - name: "DE-HTTP-95.31.215.191"
-    type: "http"
-    server: "95.31.215.191"
-    port: 2080
-  - name: "FR-SOCKS5-137.74.12.203"
+    server: "198.244.254.77"
+    port: 3128
+  - name: "FR-SOCKS5-51.159.222.74"
     type: "socks5"
-    server: "137.74.12.203"
+    server: "51.159.222.74"
     port: 1080
-  - name: "TR-SOCKS5-188.132.249.166"
-    type: "socks5"
-    server: "188.132.249.166"
-    port: 1080
-  - name: "IN-HTTP-20.235.56.94"
-    type: "http"
-    server: "20.235.56.94"
-    port: 8080
-  - name: "IN-SOCKS5-82.180.146.251-2"
+  - name: "IN-SOCKS5-82.180.146.251"
     type: "socks5"
     server: "82.180.146.251"
     port: 10800
+  - name: "IN-HTTP-20.235.56.94-2"
+    type: "http"
+    server: "20.235.56.94"
+    port: 8080
   - name: "ID-HTTP-103.130.61.61"
     type: "http"
     server: "103.130.61.61"
@@ -84,7 +68,11 @@ proxies:
     type: "http"
     server: "103.163.80.181"
     port: 8085
-  - name: "NL-SOCKS5-5.255.113.177"
+  - name: "ID-HTTP-113.11.179.180-3"
+    type: "http"
+    server: "113.11.179.180"
+    port: 8080
+  - name: "NL-SOCKS5-5.255.99.75"
     type: "socks5"
-    server: "5.255.113.177"
+    server: "5.255.99.75"
     port: 1080
