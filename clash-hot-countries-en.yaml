@@ -5,8 +5,9 @@
 # Criteria: HTTPS OK + geo match + ≥3/4 hold ~30–40s (two rounds when possible)
 # Countries: US, JP, SG, HK, KR, DE, GB, FR, TR, IN, ID, TW, MY, TH, NL, CA, AU, BR
 # Prefer encrypted (vless/ss/vmess/trojan); else no-auth HTTP/SOCKS
-# Usable total: 22
-# Per-country: {"US": 4, "JP": 3, "SG": 0, "HK": 3, "KR": 2, "DE": 3, "GB": 0, "FR": 1, "TR": 0, "IN": 1, "ID": 0, "TW": 0, "MY": 0, "TH": 0, "NL": 4, "CA": 1, "AU": 0, "BR": 0}
+# Usable total: 20
+# Per-country: {"US": 4, "JP": 3, "SG": 0, "HK": 3, "KR": 2, "DE": 1, "GB": 0, "FR": 1, "TR": 0, "IN": 1, "ID": 0, "TW": 0, "MY": 0, "TH": 0, "NL": 4, "CA": 1, "AU": 0, "BR": 0}
+# Note: duplicate server:port endpoints removed (kept first occurrence)
 proxies:
   - name: "US-HTTP-138.2.217.100"
     type: "http"
@@ -58,14 +59,6 @@ proxies:
     port: 1080
   - name: "DE-HTTP-104.238.176.200"
     type: "http"
-    server: "104.238.176.200"
-    port: 10808
-  - name: "DE-SOCKS4-104.238.176.200-2"
-    type: "socks5"
-    server: "104.238.176.200"
-    port: 10808
-  - name: "DE-SOCKS5-104.238.176.200-3"
-    type: "socks5"
     server: "104.238.176.200"
     port: 10808
   - name: "FR-HTTP-54.37.231.212"
