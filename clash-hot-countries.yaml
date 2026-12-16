@@ -1,17 +1,29 @@
 # profile-title: 热门国家免费
 # profile-update-interval: 12
 # 热门国家免费代理（中文节点名）链式/dialer-proxy 用
-# Generated: 2026-12-16 15:31:26 CST (Asia/Shanghai)
+# Generated: 2026-12-17 05:37:51 CST (Asia/Shanghai)
 # Criteria: HTTPS OK + geo match + ≥3/4 hold ~30–40s (two rounds when possible)
 # Countries: US, JP, SG, HK, KR, DE, GB, FR, TR, IN, ID, TW, MY, TH, NL, CA, AU, BR
 # Prefer encrypted (vless/ss/vmess/trojan); else no-auth HTTP/SOCKS
-# Usable total: 8
-# Per-country: {"US": 0, "JP": 1, "SG": 0, "HK": 2, "KR": 1, "DE": 2, "GB": 0, "FR": 0, "TR": 0, "IN": 0, "ID": 1, "TW": 0, "MY": 0, "TH": 0, "NL": 1, "CA": 0, "AU": 0, "BR": 0}
+# Usable total: 14
+# Per-country: {"US": 2, "JP": 2, "SG": 0, "HK": 2, "KR": 1, "DE": 2, "GB": 0, "FR": 1, "TR": 0, "IN": 1, "ID": 1, "TW": 0, "MY": 0, "TH": 0, "NL": 1, "CA": 0, "AU": 0, "BR": 1}
 proxies:
+  - name: "美国-HTTP-107.170.73.30"
+    type: "http"
+    server: "107.170.73.30"
+    port: 3128
+  - name: "美国-HTTP-138.2.217.100-2"
+    type: "http"
+    server: "138.2.217.100"
+    port: 8888
   - name: "日本-SOCKS5-101.36.104.239"
     type: "socks5"
     server: "101.36.104.239"
     port: 10808
+  - name: "日本-HTTP-116.80.96.95-2"
+    type: "http"
+    server: "116.80.96.95"
+    port: 3172
   - name: "香港-HTTP-203.86.122.227"
     type: "http"
     server: "203.86.122.227"
@@ -28,15 +40,27 @@ proxies:
     type: "http"
     server: "158.180.35.21"
     port: 8888
-  - name: "德国-SOCKS5-57.129.0.241-2"
+  - name: "德国-SOCKS5-104.238.176.200-2"
     type: "socks5"
-    server: "57.129.0.241"
+    server: "104.238.176.200"
+    port: 10808
+  - name: "法国-SOCKS5-137.74.12.203"
+    type: "socks5"
+    server: "137.74.12.203"
     port: 1080
-  - name: "印尼-HTTP-103.165.41.114"
+  - name: "印度-HTTP-20.235.56.94"
     type: "http"
-    server: "103.165.41.114"
+    server: "20.235.56.94"
+    port: 8080
+  - name: "印尼-HTTP-103.167.222.16"
+    type: "http"
+    server: "103.167.222.16"
     port: 3128
-  - name: "荷兰-SOCKS5-5.255.97.22"
-    type: "socks5"
-    server: "5.255.97.22"
-    port: 1080
+  - name: "荷兰-HTTP-134.209.92.170"
+    type: "http"
+    server: "134.209.92.170"
+    port: 2244
+  - name: "巴西-HTTP-138.0.21.0"
+    type: "http"
+    server: "138.0.21.0"
+    port: 1020
