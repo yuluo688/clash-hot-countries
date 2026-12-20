@@ -1,58 +1,54 @@
 # profile-title: 热门国家免费
 # profile-update-interval: 12
 # 热门国家免费代理（中文节点名）链式/dialer-proxy 用
-# Generated: 2026-12-20 15:34:02 CST (Asia/Shanghai)
+# Generated: 2026-12-21 05:35:32 CST (Asia/Shanghai)
 # Criteria: HTTPS OK + geo match + ≥3/4 hold ~30–40s (two rounds when possible)
 # Countries: US, JP, SG, HK, KR, DE, GB, FR, TR, IN, ID, TW, MY, TH, NL, CA, AU, BR
 # Prefer encrypted (vless/ss/vmess/trojan); else no-auth HTTP/SOCKS
-# Usable total: 12
-# Per-country: {"US": 2, "JP": 3, "SG": 0, "HK": 1, "KR": 0, "DE": 1, "GB": 0, "FR": 1, "TR": 0, "IN": 1, "ID": 1, "TW": 0, "MY": 0, "TH": 1, "NL": 0, "CA": 0, "AU": 0, "BR": 1}
+# Usable total: 11
+# Per-country: {"US": 1, "JP": 0, "SG": 1, "HK": 2, "KR": 1, "DE": 0, "GB": 0, "FR": 0, "TR": 0, "IN": 0, "ID": 3, "TW": 0, "MY": 0, "TH": 0, "NL": 1, "CA": 0, "AU": 0, "BR": 2}
 proxies:
   - name: "美国-HTTP-20.98.234.24"
     type: "http"
     server: "20.98.234.24"
     port: 8080
-  - name: "美国-HTTP-74.208.5.246-2"
+  - name: "新加坡-HTTP-111.119.162.248"
     type: "http"
-    server: "74.208.5.246"
-    port: 3128
-  - name: "日本-SOCKS5-101.36.104.239"
-    type: "socks5"
-    server: "101.36.104.239"
-    port: 10808
-  - name: "日本-HTTP-116.80.96.95-2"
-    type: "http"
-    server: "116.80.96.95"
-    port: 3172
-  - name: "日本-HTTP-116.80.49.78-3"
-    type: "http"
-    server: "116.80.49.78"
-    port: 6000
+    server: "111.119.162.248"
+    port: 10910
   - name: "香港-HTTP-203.86.122.227"
     type: "http"
     server: "203.86.122.227"
     port: 3128
-  - name: "德国-HTTP-94.26.90.129"
-    type: "http"
-    server: "94.26.90.129"
+  - name: "香港-SOCKS5-123.58.219.171-2"
+    type: "socks5"
+    server: "123.58.219.171"
+    port: 10808
+  - name: "韩国-SOCKS4-152.70.237.238"
+    type: "socks5"
+    server: "152.70.237.238"
     port: 3128
-  - name: "法国-HTTP-173.212.207.102"
+  - name: "印尼-HTTP-103.196.156.38"
     type: "http"
-    server: "173.212.207.102"
-    port: 1214
-  - name: "印度-HTTP-20.235.56.94"
-    type: "http"
-    server: "20.235.56.94"
+    server: "103.196.156.38"
     port: 8080
-  - name: "印尼-HTTP-103.130.61.61"
+  - name: "印尼-HTTP-103.130.61.61-2"
     type: "http"
     server: "103.130.61.61"
     port: 8081
-  - name: "泰国-SOCKS5-1.0.171.167"
+  - name: "印尼-HTTP-103.165.41.114-3"
+    type: "http"
+    server: "103.165.41.114"
+    port: 3128
+  - name: "荷兰-SOCKS5-5.255.109.35"
     type: "socks5"
-    server: "1.0.171.167"
+    server: "5.255.109.35"
     port: 1080
-  - name: "巴西-SOCKS5-177.26.117.41"
+  - name: "巴西-SOCKS5-152.249.238.32"
     type: "socks5"
-    server: "177.26.117.41"
+    server: "152.249.238.32"
     port: 1080
+  - name: "巴西-HTTP-187.45.105.25-2"
+    type: "http"
+    server: "187.45.105.25"
+    port: 8080
