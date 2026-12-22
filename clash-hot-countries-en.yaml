@@ -1,42 +1,66 @@
 # profile-title: Hot Countries Free
 # profile-update-interval: 12
 # Hot-country free proxies for chain/dialer-proxy use
-# Generated: 2026-12-22 05:30:26 CST (Asia/Shanghai)
+# Generated: 2026-12-22 15:28:02 CST (Asia/Shanghai)
 # Criteria: HTTPS OK + geo match + ≥3/4 hold ~30–40s (two rounds when possible)
 # Countries: US, JP, SG, HK, KR, DE, GB, FR, TR, IN, ID, TW, MY, TH, NL, CA, AU, BR
 # Prefer encrypted (vless/ss/vmess/trojan); else no-auth HTTP/SOCKS
-# Usable total: 8
-# Per-country: {"US": 2, "JP": 0, "SG": 0, "HK": 1, "KR": 1, "DE": 0, "GB": 0, "FR": 0, "TR": 1, "IN": 1, "ID": 1, "TW": 0, "MY": 0, "TH": 0, "NL": 0, "CA": 0, "AU": 0, "BR": 1}
+# Usable total: 14
+# Per-country: {"US": 3, "JP": 2, "SG": 0, "HK": 3, "KR": 0, "DE": 1, "GB": 0, "FR": 1, "TR": 0, "IN": 2, "ID": 1, "TW": 1, "MY": 0, "TH": 0, "NL": 0, "CA": 0, "AU": 0, "BR": 0}
 proxies:
-  - name: "US-HTTP-74.91.31.147"
+  - name: "US-HTTP-13.59.172.95"
     type: "http"
-    server: "74.91.31.147"
+    server: "13.59.172.95"
     port: 3128
-  - name: "US-HTTP-100.21.4.122-2"
+  - name: "US-HTTP-153.72.71.193-2"
     type: "http"
-    server: "100.21.4.122"
-    port: 3128
+    server: "153.72.71.193"
+    port: 8081
+  - name: "US-HTTP-153.72.224.16-3"
+    type: "http"
+    server: "153.72.224.16"
+    port: 8080
+  - name: "JP-SOCKS5-101.36.104.46"
+    type: "socks5"
+    server: "101.36.104.46"
+    port: 10808
+  - name: "JP-HTTP-153.72.71.145-2"
+    type: "http"
+    server: "153.72.71.145"
+    port: 8080
   - name: "HK-HTTP-203.86.122.227"
     type: "http"
     server: "203.86.122.227"
     port: 3128
-  - name: "KR-SOCKS5-121.169.46.116"
+  - name: "HK-SOCKS5-123.58.219.171-2"
     type: "socks5"
-    server: "121.169.46.116"
-    port: 1090
-  - name: "TR-SOCKS5-85.153.171.121"
-    type: "socks5"
-    server: "85.153.171.121"
-    port: 1080
+    server: "123.58.219.171"
+    port: 10808
+  - name: "HK-HTTP-210.176.114.190-3"
+    type: "http"
+    server: "210.176.114.190"
+    port: 8080
+  - name: "DE-HTTP-217.154.195.87"
+    type: "http"
+    server: "217.154.195.87"
+    port: 8888
+  - name: "FR-HTTP-153.72.71.139"
+    type: "http"
+    server: "153.72.71.139"
+    port: 8080
   - name: "IN-HTTP-20.235.56.94"
     type: "http"
     server: "20.235.56.94"
     port: 8080
-  - name: "ID-HTTP-182.253.109.78"
+  - name: "IN-HTTP-153.72.224.224-2"
     type: "http"
-    server: "182.253.109.78"
+    server: "153.72.224.224"
     port: 8080
-  - name: "BR-HTTP-189.126.211.62"
+  - name: "ID-HTTP-103.147.135.32"
     type: "http"
-    server: "189.126.211.62"
+    server: "103.147.135.32"
+    port: 8082
+  - name: "TW-HTTP-153.72.224.32"
+    type: "http"
+    server: "153.72.224.32"
     port: 8080
