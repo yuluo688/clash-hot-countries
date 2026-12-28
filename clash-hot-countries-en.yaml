@@ -5,8 +5,8 @@
 # Criteria: HTTPS OK + geo match + ≥3/4 hold ~30–40s (two rounds when possible)
 # Countries: US, JP, SG, HK, KR, DE, GB, FR, TR, IN, ID, TW, MY, TH, NL, CA, AU, BR
 # Prefer encrypted (vless/ss/vmess/trojan); else no-auth HTTP/SOCKS
-# Usable total: 20
-# Per-country: {"US": 3, "JP": 2, "SG": 0, "HK": 1, "KR": 2, "DE": 1, "GB": 0, "FR": 0, "TR": 0, "IN": 2, "ID": 2, "TW": 0, "MY": 0, "TH": 5, "NL": 0, "CA": 0, "AU": 1, "BR": 1}
+# Usable total: 23
+# Per-country: {"US": 3, "JP": 2, "SG": 0, "HK": 1, "KR": 2, "DE": 1, "GB": 1, "FR": 1, "TR": 0, "IN": 2, "ID": 2, "TW": 0, "MY": 0, "TH": 5, "NL": 1, "CA": 0, "AU": 1, "BR": 1}
 proxies:
   - name: "US-HTTP-20.98.234.24"
     type: "http"
@@ -44,6 +44,14 @@ proxies:
     type: "socks5"
     server: "91.107.179.68"
     port: 10809
+  - name: "GB-HTTP-34.105.252.3"
+    type: "http"
+    server: "34.105.252.3"
+    port: 3128
+  - name: "FR-HTTP-141.94.22.37"
+    type: "http"
+    server: "141.94.22.37"
+    port: 3128
   - name: "IN-SOCKS4-121.241.64.115"
     type: "socks5"
     server: "121.241.64.115"
@@ -80,6 +88,10 @@ proxies:
     type: "http"
     server: "101.108.62.153"
     port: 8080
+  - name: "NL-SOCKS5-5.255.109.35"
+    type: "socks5"
+    server: "5.255.109.35"
+    port: 1080
   - name: "AU-HTTP-210.8.69.106"
     type: "http"
     server: "210.8.69.106"
