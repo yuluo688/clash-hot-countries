@@ -1,142 +1,130 @@
 # profile-title: Hot Countries Free
 # profile-update-interval: 12
 # Hot-country free proxies for chain/dialer-proxy use
-# Generated: 2026-12-30 05:33:16 CST (Asia/Shanghai)
+# Generated: 2026-12-30 15:38:54 CST (Asia/Shanghai)
 # Criteria: HTTPS OK + geo match + ≥3/4 hold ~30–40s (two rounds when possible)
 # Countries: US, JP, SG, HK, KR, DE, GB, FR, TR, IN, ID, TW, MY, TH, NL, CA, AU, BR
 # Prefer encrypted (vless/ss/vmess/trojan); else no-auth HTTP/SOCKS
-# Usable total: 33
-# Per-country: {"US": 5, "JP": 4, "SG": 0, "HK": 4, "KR": 2, "DE": 4, "GB": 0, "FR": 1, "TR": 1, "IN": 4, "ID": 1, "TW": 0, "MY": 0, "TH": 1, "NL": 2, "CA": 0, "AU": 1, "BR": 3}
+# Usable total: 30
+# Per-country: {"US": 2, "JP": 3, "SG": 0, "HK": 2, "KR": 2, "DE": 2, "GB": 0, "FR": 1, "TR": 2, "IN": 2, "ID": 4, "TW": 0, "MY": 0, "TH": 5, "NL": 1, "CA": 0, "AU": 1, "BR": 3}
 proxies:
-  - name: "US-HTTP-35.92.234.10"
+  - name: "US-HTTP-162.35.163.246"
     type: "http"
-    server: "35.92.234.10"
+    server: "162.35.163.246"
     port: 3128
   - name: "US-HTTP-165.154.162.73-2"
     type: "http"
     server: "165.154.162.73"
     port: 8888
-  - name: "US-HTTP-18.236.193.187-3"
+  - name: "JP-HTTP-140.238.32.108"
     type: "http"
-    server: "18.236.193.187"
+    server: "140.238.32.108"
     port: 3128
-  - name: "US-HTTP-35.88.95.198-4"
-    type: "http"
-    server: "35.88.95.198"
-    port: 3128
-  - name: "US-HTTP-35.88.248.48-5"
-    type: "http"
-    server: "35.88.248.48"
-    port: 3128
-  - name: "JP-HTTP-116.80.45.139"
-    type: "http"
-    server: "116.80.45.139"
-    port: 6000
-  - name: "JP-HTTP-116.80.48.76-2"
-    type: "http"
-    server: "116.80.48.76"
-    port: 6000
-  - name: "JP-HTTP-116.80.49.76-3"
+  - name: "JP-HTTP-116.80.49.76-2"
     type: "http"
     server: "116.80.49.76"
     port: 6000
-  - name: "JP-HTTP-116.80.46.251-4"
+  - name: "JP-HTTP-116.80.43.197-3"
     type: "http"
-    server: "116.80.46.251"
+    server: "116.80.43.197"
     port: 6000
-  - name: "HK-HTTP-34.96.238.40"
-    type: "http"
-    server: "34.96.238.40"
-    port: 8080
-  - name: "HK-SOCKS5-8.217.103.13-2"
-    type: "socks5"
-    server: "8.217.103.13"
-    port: 31406
-  - name: "HK-SOCKS5-123.58.219.171-3"
+  - name: "HK-SOCKS5-123.58.219.171"
     type: "socks5"
     server: "123.58.219.171"
     port: 10808
-  - name: "HK-HTTP-43.99.60.244-4"
+  - name: "HK-HTTP-43.99.60.244-2"
     type: "http"
     server: "43.99.60.244"
     port: 8089
-  - name: "KR-SOCKS5-183.106.215.208"
+  - name: "KR-SOCKS5-121.169.46.116"
     type: "socks5"
-    server: "183.106.215.208"
-    port: 1080
-  - name: "KR-HTTP-49.254.204.134-2"
+    server: "121.169.46.116"
+    port: 1090
+  - name: "KR-HTTP-118.33.124.132-2"
     type: "http"
-    server: "49.254.204.134"
-    port: 34782
-  - name: "DE-HTTP-5.83.158.235"
-    type: "http"
-    server: "5.83.158.235"
-    port: 8443
-  - name: "DE-HTTP-217.154.195.87-2"
+    server: "118.33.124.132"
+    port: 52667
+  - name: "DE-HTTP-217.154.195.87"
     type: "http"
     server: "217.154.195.87"
     port: 8888
-  - name: "DE-SOCKS5-5.83.158.235-3"
-    type: "socks5"
-    server: "5.83.158.235"
-    port: 8443
-  - name: "DE-SOCKS5-91.107.179.68-4"
-    type: "socks5"
-    server: "91.107.179.68"
-    port: 10809
-  - name: "FR-SOCKS5-166.108.136.193"
-    type: "socks5"
-    server: "166.108.136.193"
-    port: 1080
-  - name: "TR-HTTP-79.98.32.82"
+  - name: "DE-HTTP-212.86.52.106-2"
     type: "http"
-    server: "79.98.32.82"
+    server: "212.86.52.106"
     port: 8080
-  - name: "IN-HTTP-121.241.64.115"
+  - name: "FR-HTTP-173.249.38.205"
     type: "http"
-    server: "121.241.64.115"
+    server: "173.249.38.205"
+    port: 3128
+  - name: "TR-HTTP-201.4.68.123"
+    type: "http"
+    server: "201.4.68.123"
     port: 8080
-  - name: "IN-HTTP-202.160.174.83-2"
+  - name: "TR-HTTP-222.167.236.151-2"
+    type: "http"
+    server: "222.167.236.151"
+    port: 8080
+  - name: "IN-HTTP-202.160.174.83"
     type: "http"
     server: "202.160.174.83"
     port: 8080
-  - name: "IN-SOCKS5-47.247.130.230-3"
+  - name: "IN-SOCKS5-202.160.174.83-2"
     type: "socks5"
-    server: "47.247.130.230"
+    server: "202.160.174.83"
     port: 1080
-  - name: "IN-SOCKS5-121.241.64.115-4"
-    type: "socks5"
-    server: "121.241.64.115"
-    port: 1080
-  - name: "ID-HTTP-103.165.41.114"
+  - name: "ID-HTTP-103.130.61.61"
     type: "http"
-    server: "103.165.41.114"
-    port: 3128
-  - name: "TH-HTTP-223.207.98.19"
+    server: "103.130.61.61"
+    port: 8081
+  - name: "ID-HTTP-103.175.238.106-2"
     type: "http"
-    server: "223.207.98.19"
+    server: "103.175.238.106"
+    port: 8082
+  - name: "ID-HTTP-103.147.134.79-3"
+    type: "http"
+    server: "103.147.134.79"
+    port: 8082
+  - name: "ID-HTTP-103.169.129.8-4"
+    type: "http"
+    server: "103.169.129.8"
+    port: 8082
+  - name: "TH-HTTP-124.121.18.162"
+    type: "http"
+    server: "124.121.18.162"
+    port: 8080
+  - name: "TH-HTTP-203.150.128.175-2"
+    type: "http"
+    server: "203.150.128.175"
+    port: 8080
+  - name: "TH-HTTP-125.24.145.164-3"
+    type: "http"
+    server: "125.24.145.164"
+    port: 8080
+  - name: "TH-HTTP-203.150.128.212-4"
+    type: "http"
+    server: "203.150.128.212"
+    port: 8080
+  - name: "TH-HTTP-223.206.5.28-5"
+    type: "http"
+    server: "223.206.5.28"
     port: 8080
   - name: "NL-HTTP-134.209.92.170"
     type: "http"
     server: "134.209.92.170"
     port: 2244
-  - name: "NL-HTTP-111.119.162.248-2"
-    type: "http"
-    server: "111.119.162.248"
-    port: 10926
   - name: "AU-HTTP-210.8.69.106"
     type: "http"
     server: "210.8.69.106"
     port: 808
-  - name: "BR-HTTP-45.229.157.97"
+  - name: "BR-HTTP-191.5.126.28"
     type: "http"
-    server: "45.229.157.97"
-    port: 3128
-  - name: "BR-HTTP-200.115.100.33-2"
+    server: "191.5.126.28"
+    port: 8080
+  - name: "BR-HTTP-201.91.248.67-2"
+    type: "http"
+    server: "201.91.248.67"
+    port: 20183
+  - name: "BR-HTTP-200.115.100.33-3"
     type: "http"
     server: "200.115.100.33"
     port: 8080
-  - name: "BR-HTTP-45.4.195.254-3"
-    type: "http"
-    server: "45.4.195.254"
-    port: 8151
